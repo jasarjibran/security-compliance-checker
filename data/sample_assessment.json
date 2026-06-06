@@ -1,0 +1,45 @@
+{
+  "metadata": {
+    "organization": "Acme Corp (Demo)",
+    "timestamp": "2026-06-01T14:30:00",
+    "frameworks": ["NIST CSF", "CIS Benchmarks v8"],
+    "tool": "Security Compliance Checker v1.0",
+    "platform": "Linux 5.15"
+  },
+  "summary": {
+    "overall_score": 61.1,
+    "risk_rating": "HIGH",
+    "severity_failures": {
+      "Critical": 2,
+      "High": 3,
+      "Medium": 1
+    },
+    "category_scores": {
+      "Identify": {"pass": 1, "fail": 2, "total": 3, "pct": 33.3},
+      "Protect": {"pass": 3, "fail": 2, "total": 5, "pct": 60.0},
+      "Detect": {"pass": 3, "fail": 1, "total": 4, "pct": 75.0},
+      "Respond": {"pass": 2, "fail": 1, "total": 3, "pct": 66.7},
+      "Recover": {"pass": 2, "fail": 0, "total": 2, "pct": 100.0}
+    }
+  },
+  "findings": {
+    "ID.AM-1": {"status": "FAIL", "control_name": "Asset Inventory", "severity": "High"},
+    "ID.AM-2": {"status": "FAIL", "control_name": "Software Inventory", "severity": "High"},
+    "ID.RA-1": {"status": "PASS", "control_name": "Vulnerability Identification", "severity": "High"},
+    "PR.AC-1": {"status": "FAIL", "control_name": "Identity Management", "severity": "Critical"},
+    "PR.AC-3": {"status": "PASS", "control_name": "Remote Access Management", "severity": "High"},
+    "PR.DS-1": {"status": "PASS", "control_name": "Data at Rest Protection", "severity": "High"},
+    "PR.DS-2": {"status": "FAIL", "control_name": "Data in Transit Protection", "severity": "High"},
+    "PR.IP-1": {"status": "PASS", "control_name": "Baseline Configuration", "severity": "Medium"},
+    "PR.IP-12": {"status": "PASS", "control_name": "Vulnerability Management Plan", "severity": "High"},
+    "DE.AE-1": {"status": "PASS", "control_name": "Network Baseline", "severity": "Medium"},
+    "DE.CM-1": {"status": "PASS", "control_name": "Network Monitoring", "severity": "Critical"},
+    "DE.CM-3": {"status": "FAIL", "control_name": "Personnel Activity Monitoring", "severity": "Critical"},
+    "DE.CM-7": {"status": "PASS", "control_name": "Unauthorized Activity Detection", "severity": "High"},
+    "RS.RP-1": {"status": "PASS", "control_name": "Response Plan", "severity": "Critical"},
+    "RS.CO-2": {"status": "PASS", "control_name": "Incident Reporting", "severity": "High"},
+    "RS.AN-1": {"status": "FAIL", "control_name": "Investigation Notifications", "severity": "High"},
+    "RC.RP-1": {"status": "PASS", "control_name": "Recovery Plan", "severity": "High"},
+    "RC.IM-1": {"status": "PASS", "control_name": "Recovery Plan Improvement", "severity": "Medium"}
+  }
+}

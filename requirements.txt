@@ -1,0 +1,11 @@
+# Security Compliance Checker — Dependencies
+# All core functionality uses Python standard library only
+# No external dependencies required for basic usage
+
+# Optional: for enhanced PDF report generation
+# reportlab>=4.0.0
+
+# Optional: for Excel report output
+# openpyxl>=3.1.0
+
+# Python 3.8+ required
